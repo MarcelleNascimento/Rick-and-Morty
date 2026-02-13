@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ...... Fonte ...... -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
+
+    <!-- ...... CSS ...... -->
+    <link rel="stylesheet" href="assets/style.css">
+
+    <title>Rick and Morty</title>
+</head>
+<body>
+    <span class="titulo">Rick and Morty</span>
+    <section class="busca">
+        <input id="caixaBusca" type="text" placeholder="Digite um nome (ex: rick)">
+        <input id="btnBuscar" type="button" value="Buscar">
+    </section>
+    <section id="pagination" class="hidden">
+        <input id="btnPrev" class="btn" type="button" value="<">
+        <div id="page"></div>
+        <input id="btnNext" class="btn" type="button" value=">">
+    </section>
+    <div id="personagens">
+        <!-- ...... Lista de pesonagens aqui ...... -->
+    </div>
+
+    <div id="modal" class="modal hidden">
+    <div class="modal-content" role="dialog" aria-modal="true">
+        <button id="modalFechar" class="modal-fechar" aria-label="Fechar">✕</button>
+        <div id="modalBody">
+            <!-- ...... Infos dos personagens aqui ...... -->
+            
+        </div>
+    </div>
+    </div>
+
+    <!-- ...... Scripts ...... -->
+    <script src="assets/script.js" defer></script>
+</body>
+</html>
